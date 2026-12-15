@@ -17,7 +17,7 @@ Telefon uchun mos, o‘rnatiladigan web ilova prototipi. Kunlik ovqat yozuvlari 
 
 ## Avtomatik rasm tahlili
 
-Ilova Food-101 toifalaridagi ovqatlarni brauzer ichida tasniflash uchun ochiq ONNX modelidan foydalanadi. Model birinchi rasm tahlilida internetdan taxminan 95 MB yuklanadi. Rasm tahlil uchun serverga yuborilmaydi. Model taom nomini taxmin qiladi; porsiya miqdori va oziq qiymatlari umumiy jadvaldan hisoblanadi va qo‘lda tekshirib tuzatilishi kerak. O‘zbek taomlari va aralash ovqatlarda aniqlik cheklangan bo‘lishi mumkin.
+Ilova Food-101 toifalaridagi ovqatlarni brauzer ichida tasniflash uchun ochiq ONNX modelidan foydalanadi. Meva va sabzavotlarni aniqlash modeli birinchi marta taxminan 15 MB yuklanadi. Tayyor taom rasmlarida qo‘shimcha Food-101 modeli taxminan 95 MB yuklanishi mumkin. Rasm tahlil uchun serverga yuborilmaydi. Rasmni tahlil qilish qurilma brauzerida bajariladi. Model taom nomini taxmin qiladi; porsiya miqdori va oziq qiymatlari umumiy jadvaldan hisoblanadi va qo‘lda tekshirib tuzatilishi kerak. O‘zbek taomlari va aralash ovqatlarda aniqlik cheklangan bo‘lishi mumkin.
 
 ## Qo‘shimcha imkoniyatlar
 
