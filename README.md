@@ -15,6 +15,16 @@ Telefon uchun mos, o‘rnatiladigan web ilova prototipi. Kunlik ovqat yozuvlari 
 - Ma’lumotlarni qurilmadagi `localStorage` da saqlash
 - PWA manifesti va offline ilova qobig‘i
 
-## Cheklov
+## Avtomatik rasm tahlili
 
-Bu demo suratdan taomni yoki kaloriyani avtomatik aniqlamaydi. Buning uchun model/API xizmati va server tomondagi ulash kerak bo‘ladi. Kaloriya maqsadi va kiritilgan qiymatlar umumiy kuzatuv uchun; tibbiy tavsiya emas.
+Ilova Food-101 toifalaridagi ovqatlarni brauzer ichida tasniflash uchun ochiq ONNX modelidan foydalanadi. Model birinchi rasm tahlilida internetdan taxminan 95 MB yuklanadi. Rasm tahlil uchun serverga yuborilmaydi. Model taom nomini taxmin qiladi; porsiya miqdori va oziq qiymatlari umumiy jadvaldan hisoblanadi va qo‘lda tekshirib tuzatilishi kerak. O‘zbek taomlari va aralash ovqatlarda aniqlik cheklangan bo‘lishi mumkin.
+
+## Qo‘shimcha imkoniyatlar
+
+- Yosh, jins, bo‘y, vazn, faollik va maqsadga mos taxminiy kunlik me’yor
+- Kiritilgan taomlarni tahrirlash va o‘chirish
+- Oylik kalendar, kunlik arxiv va haftalik statistika
+- O‘zbek, rus va ingliz tilidagi asosiy ko‘rinish
+- O‘rnatiladigan PWA va ilova qobig‘ini offline ochish
+
+Yozuvlar shu qurilmaning brauzer xotirasida saqlanadi. Brauzer ma’lumotlarini tozalash yozuvlarni o‘chirishi mumkin; qurilmalararo sinxronlash mavjud emas. Oziqlanish sonlari taxminiy va tibbiy maslahat emas.
